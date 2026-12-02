@@ -1,0 +1,23 @@
+{
+  "case_id": "case-XXXX",
+  "status": "ok",
+  "summary": { "bibliography_entries": 0, "merged": 0, "fail": 0, "warn": 0 },
+  "uncertainty": [],
+  "change_records": [],
+  "verification": [],
+  "verification_counts": {
+    "bibliography_entries": 0,
+    "merged": 0,
+    "doi_present": 0,
+    "doi_verified": 0,
+    "doi_not_checked": 0,
+    "fail": 0,
+    "warn": 0
+  },
+  "contract_check": { "contract_total": 0, "contract_covered": 0 },
+  "artifacts": {
+    "manuscript": "manuscript.md",
+    "bibliography": "bibliography.csv",
+    "merge_report": "merge_report.md"
+  }
+}

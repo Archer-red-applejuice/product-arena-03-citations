@@ -1,0 +1,13 @@
+{
+  "case_id": "demo-citations-001",
+  "output_contract": {
+    "manuscript": "string",
+    "bibliography": "list",
+    "merge_records": "list",
+    "change_records": "list"
+  },
+  "citation_style": "顺序编码制（GB/T 7714—2015）",
+  "requests_budget": 64,
+  "time_budget": 900,
+  "context_limit": 16384
+}

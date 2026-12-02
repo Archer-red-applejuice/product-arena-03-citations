@@ -1,0 +1,3 @@
+Graph neural networks have become a standard tool for learning on graph-structured data [1]. Attention-based aggregation was proposed to weigh neighbors by learned importance [2], improving over the mean-pooling used in earlier spectral and spatial approaches [3,4]. Subsequent work combined multi-head attention with residual connections [2-4]. Kipf and Welling (2017) showed that a simple two-layer model suffices for semi-supervised node classification [5].
+
+For the analysis in this section, we adopt the same experimental protocol as the above works [1,5].

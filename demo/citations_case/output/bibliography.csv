@@ -1,0 +1,5 @@
+id,title,author,year,doi,doi_status,journal,volume,pages,raw
+1,Graph Attention Networks,"Veličković, P. et al.",2018,10.17863/CAM.48429,not_checked,ICLR,,,"[1] Veličković, P. et al. Graph Attention Networks. ICLR, 2018."
+2,Semi-Supervised Classification with Graph Convolutional Networks,"Kipf, T. N. & Welling, M.",2017,10.48550/arXiv.1609.02907,not_checked,ICLR,,,"[3] Kipf, T. N. & Welling, M. Semi-Supervised Classification with Graph Convolutional Networks. ICLR, 2017."
+3,Convolutional Networks on Graphs for Learning Molecular Fingerprints,"Duvenaud, D. et al.",2015,10.5555/2969033.2969088,not_checked,NeurIPS,,,"[4] Duvenaud, D. et al. Convolutional Networks on Graphs for Learning Molecular Fingerprints. NeurIPS, 2015."
+4,Inductive Representation Learning on Large Graphs,"Hamilton, W. L.; Ying, R.; Leskovec, J.",2017,10.5555/3294771.3294869,not_checked,NeurIPS,,,"[5] Hamilton, W. L., Ying, R., Leskovec, J. Inductive Representation Learning on Large Graphs. NeurIPS, 2017."

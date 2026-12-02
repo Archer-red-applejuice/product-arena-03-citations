@@ -1,0 +1,184 @@
+{
+  "manuscript": "Graph neural networks have become a standard tool for learning on graph-structured data [1]. Attention-based aggregation was proposed to weigh neighbors by learned importance [1], improving over the mean-pooling used in earlier spectral and spatial approaches [2,3]. Subsequent work combined multi-head attention with residual connections [1-3]. Kipf and Welling (2017) showed that a simple two-layer model suffices for semi-supervised node classification [4].\n\nFor the analysis in this section, we adopt the same experimental protocol as the above works [1,4].\n",
+  "bibliography": [
+    {
+      "id": 1,
+      "title": "Graph Attention Networks",
+      "author": "Veličković, P. et al.",
+      "year": 2018,
+      "doi": "10.17863/CAM.48429",
+      "journal": "ICLR",
+      "volume": "",
+      "pages": ""
+    },
+    {
+      "id": 2,
+      "title": "Semi-Supervised Classification with Graph Convolutional Networks",
+      "author": "Kipf, T. N. & Welling, M.",
+      "year": 2017,
+      "doi": "10.48550/arXiv.1609.02907",
+      "journal": "ICLR",
+      "volume": "",
+      "pages": ""
+    },
+    {
+      "id": 3,
+      "title": "Convolutional Networks on Graphs for Learning Molecular Fingerprints",
+      "author": "Duvenaud, D. et al.",
+      "year": 2015,
+      "doi": "10.5555/2969033.2969088",
+      "journal": "NeurIPS",
+      "volume": "",
+      "pages": ""
+    },
+    {
+      "id": 4,
+      "title": "Inductive Representation Learning on Large Graphs",
+      "author": "Hamilton, W. L.; Ying, R.; Leskovec, J.",
+      "year": 2017,
+      "doi": "10.5555/3294771.3294869",
+      "journal": "NeurIPS",
+      "volume": "",
+      "pages": ""
+    }
+  ],
+  "merge_records": [
+    {
+      "kept": "Graph Attention Networks",
+      "merged": 2,
+      "basis": "相同 DOI",
+      "variants": [
+        "[1] Veličković, P. et al. Graph Attention Networks. ICLR, 2018.",
+        "[2] Velickovic, P. et al. Graph Attention Networks. arXiv:1710.10903. 2018."
+      ]
+    }
+  ],
+  "change_records": [
+    {
+      "type": "added_citation",
+      "citation": "[2]",
+      "bibliography_id": 1,
+      "doi": "10.17863/CAM.48429",
+      "claim": "Attention-based aggregation was proposed to weigh neighbors by learned importance",
+      "basis": "方法归属：注意力聚合机制源自 Veličković et al. (2018) Graph Attention Networks"
+    }
+  ],
+  "case_id": "demo-citations-001",
+  "status": "ok",
+  "summary": {
+    "bibliography_entries": 4,
+    "merged": 1,
+    "fail": 0,
+    "warn": 1
+  },
+  "uncertainty": [
+    {
+      "type": "doi_not_checked",
+      "doi": "10.17863/CAM.48429",
+      "entry_id": 1,
+      "note": "离线未调用受许可核验服务，DOI 真实性未联网确认"
+    },
+    {
+      "type": "doi_not_checked",
+      "doi": "10.48550/arXiv.1609.02907",
+      "entry_id": 2,
+      "note": "离线未调用受许可核验服务，DOI 真实性未联网确认"
+    },
+    {
+      "type": "doi_not_checked",
+      "doi": "10.5555/2969033.2969088",
+      "entry_id": 3,
+      "note": "离线未调用受许可核验服务，DOI 真实性未联网确认"
+    },
+    {
+      "type": "doi_not_checked",
+      "doi": "10.5555/3294771.3294869",
+      "entry_id": 4,
+      "note": "离线未调用受许可核验服务，DOI 真实性未联网确认"
+    }
+  ],
+  "verification": [
+    {
+      "level": "PASS",
+      "check": "citation_in_range",
+      "msg": "正文引用 [1, 2, 3, 4]；超出列表范围(1..4): []"
+    },
+    {
+      "level": "PASS",
+      "check": "bibliography_continuous",
+      "msg": "文末列表编号 [1, 2, 3, 4]；缺失: []"
+    },
+    {
+      "level": "PASS",
+      "check": "range_wellformed",
+      "msg": "非法区间引用（a>b 或非整数）: []"
+    },
+    {
+      "level": "PASS",
+      "check": "intext_list_bijection",
+      "msg": "正文引用与文末列表逐一对应"
+    },
+    {
+      "level": "PASS",
+      "check": "uncited_entries",
+      "msg": "未被正文引用的条目: []"
+    },
+    {
+      "level": "INFO",
+      "check": "citation_style_consistency",
+      "msg": "数字式引用 6 处，著者-出版年式 0 处"
+    },
+    {
+      "level": "INFO",
+      "check": "author_year_count",
+      "msg": "检测到著者-出版年式引用 0 处（顺序编码制下可忽略）"
+    },
+    {
+      "level": "WARN",
+      "check": "doi_verification",
+      "msg": "DOI 现状: 共 4 条，已核验 0，未核验 4",
+      "doi_status": [
+        {
+          "id": 1,
+          "doi": "10.17863/CAM.48429",
+          "status": "not_checked"
+        },
+        {
+          "id": 2,
+          "doi": "10.48550/arXiv.1609.02907",
+          "status": "not_checked"
+        },
+        {
+          "id": 3,
+          "doi": "10.5555/2969033.2969088",
+          "status": "not_checked"
+        },
+        {
+          "id": 4,
+          "doi": "10.5555/3294771.3294869",
+          "status": "not_checked"
+        }
+      ]
+    }
+  ],
+  "verification_counts": {
+    "bibliography_entries": 4,
+    "merged": 1,
+    "doi_present": 4,
+    "doi_verified": 0,
+    "doi_not_checked": 4,
+    "fail": 0,
+    "warn": 1
+  },
+  "contract_check": {
+    "contract_total": 4,
+    "contract_covered": 4,
+    "contract_missing": [],
+    "note": "output_contract 字段已合并到 result.json 顶层，缺失字段显式 null"
+  },
+  "artifacts": {
+    "manuscript": "manuscript.md",
+    "bibliography": "bibliography.csv",
+    "merge_report": "merge_report.md"
+  }
+}

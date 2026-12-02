@@ -1,0 +1,103 @@
+{
+  "fail": 0,
+  "warn": 1,
+  "n_bib": 4,
+  "n_cited": 4,
+  "cited": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "findings": [
+    {
+      "level": "PASS",
+      "check": "citation_in_range",
+      "msg": "正文引用 [1, 2, 3, 4]；超出列表范围(1..4): []"
+    },
+    {
+      "level": "PASS",
+      "check": "bibliography_continuous",
+      "msg": "文末列表编号 [1, 2, 3, 4]；缺失: []"
+    },
+    {
+      "level": "PASS",
+      "check": "range_wellformed",
+      "msg": "非法区间引用（a>b 或非整数）: []"
+    },
+    {
+      "level": "PASS",
+      "check": "intext_list_bijection",
+      "msg": "正文引用与文末列表逐一对应"
+    },
+    {
+      "level": "PASS",
+      "check": "uncited_entries",
+      "msg": "未被正文引用的条目: []"
+    },
+    {
+      "level": "INFO",
+      "check": "citation_style_consistency",
+      "msg": "数字式引用 6 处，著者-出版年式 0 处"
+    },
+    {
+      "level": "INFO",
+      "check": "author_year_count",
+      "msg": "检测到著者-出版年式引用 0 处（顺序编码制下可忽略）"
+    },
+    {
+      "level": "WARN",
+      "check": "doi_verification",
+      "msg": "DOI 现状: 共 4 条，已核验 0，未核验 4",
+      "doi_status": [
+        {
+          "id": 1,
+          "doi": "10.17863/CAM.48429",
+          "status": "not_checked"
+        },
+        {
+          "id": 2,
+          "doi": "10.48550/arXiv.1609.02907",
+          "status": "not_checked"
+        },
+        {
+          "id": 3,
+          "doi": "10.5555/2969033.2969088",
+          "status": "not_checked"
+        },
+        {
+          "id": 4,
+          "doi": "10.5555/3294771.3294869",
+          "status": "not_checked"
+        }
+      ]
+    }
+  ],
+  "doi": {
+    "doi_present": 4,
+    "doi_verified": 0,
+    "doi_not_checked": 4,
+    "doi_status": [
+      {
+        "id": 1,
+        "doi": "10.17863/CAM.48429",
+        "status": "not_checked"
+      },
+      {
+        "id": 2,
+        "doi": "10.48550/arXiv.1609.02907",
+        "status": "not_checked"
+      },
+      {
+        "id": 3,
+        "doi": "10.5555/2969033.2969088",
+        "status": "not_checked"
+      },
+      {
+        "id": 4,
+        "doi": "10.5555/3294771.3294869",
+        "status": "not_checked"
+      }
+    ]
+  }
+}

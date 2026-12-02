@@ -1,0 +1,9 @@
+{
+  "entries": [
+    {"id": 1, "title": "Graph Attention Networks", "author": "Veličković, P. et al.", "year": 2018, "doi": "10.17863/CAM.48429", "journal": "ICLR", "volume": "", "pages": "", "raw": "[1] Veličković, P. et al. Graph Attention Networks. ICLR, 2018."},
+    {"id": 2, "title": "Graph Attention Networks", "author": "Velickovic, Petar; Cucurull, Guillem; Casas, Arantxa; Romero, Adriana; Lio, Pietro; Bengio, Yoshua", "year": 2018, "doi": "10.17863/CAM.48429", "journal": "International Conference on Learning Representations", "volume": "", "pages": "", "raw": "[2] Velickovic, P. et al. Graph Attention Networks. arXiv:1710.10903. 2018."},
+    {"id": 3, "title": "Semi-Supervised Classification with Graph Convolutional Networks", "author": "Kipf, T. N. & Welling, M.", "year": 2017, "doi": "10.48550/arXiv.1609.02907", "journal": "ICLR", "volume": "", "pages": "", "raw": "[3] Kipf, T. N. & Welling, M. Semi-Supervised Classification with Graph Convolutional Networks. ICLR, 2017."},
+    {"id": 4, "title": "Convolutional Networks on Graphs for Learning Molecular Fingerprints", "author": "Duvenaud, D. et al.", "year": 2015, "doi": "10.5555/2969033.2969088", "journal": "NeurIPS", "volume": "", "pages": "", "raw": "[4] Duvenaud, D. et al. Convolutional Networks on Graphs for Learning Molecular Fingerprints. NeurIPS, 2015."},
+    {"id": 5, "title": "Inductive Representation Learning on Large Graphs", "author": "Hamilton, W. L.; Ying, R.; Leskovec, J.", "year": 2017, "doi": "10.5555/3294771.3294869", "journal": "NeurIPS", "volume": "", "pages": "", "raw": "[5] Hamilton, W. L., Ying, R., Leskovec, J. Inductive Representation Learning on Large Graphs. NeurIPS, 2017."}
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "manuscript": "string",
+  "bibliography": "list",
+  "merge_records": "list",
+  "change_records": "list"
+}

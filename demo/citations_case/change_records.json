@@ -1,0 +1,10 @@
+[
+  {
+    "type": "added_citation",
+    "citation": "[2]",
+    "bibliography_id": 1,
+    "doi": "10.17863/CAM.48429",
+    "claim": "Attention-based aggregation was proposed to weigh neighbors by learned importance",
+    "basis": "方法归属：注意力聚合机制源自 Veličković et al. (2018) Graph Attention Networks"
+  }
+]
